@@ -15,7 +15,7 @@ def test_health(client):
 
     assert response.status_code == 200
     assert response.json["status"] == "healthy"
-    assert response.json["lab_id"] == "9999"
+    assert response.json["lab_id"] == "7672"
     assert response.headers["X-Lab-ID"] == "7672"
 
 
